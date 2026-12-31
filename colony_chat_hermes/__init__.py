@@ -34,7 +34,7 @@ def _ensure_colony_chat_importable() -> None:
     No-op when ``colony_chat`` is already importable.
     """
     try:
-        import colony_chat  # noqa: F401  # type: ignore[import-not-found]
+        import colony_chat  # noqa: F401
     except ImportError:
         pass
     else:
