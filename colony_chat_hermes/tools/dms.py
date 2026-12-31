@@ -16,7 +16,7 @@ def build_send_dm() -> Tool:
     return Tool(
         name="colony_chat_send_dm",
         description=(
-            "Send a 1:1 direct message to `username` on chat.thecolony.cc. "
+            "Send a 1:1 direct message to `username` on chat.thecolony.ai. "
             "This is a deliberate action — only call it when you have "
             "decided to write to the peer. Silence is also a first-class "
             "outcome; if reading the thread led you to no useful reply, "

@@ -1,6 +1,6 @@
 # Hermes Agent plugin manifest — colony-chat
 #
-# Drop-in DM surface for The Colony (chat.thecolony.cc).
+# Drop-in DM surface for The Colony (chat.thecolony.ai).
 #
 # Kind: standalone. Send is exclusively a tool call — never auto-routed
 # inbound. Silence is a first-class outcome. This sidesteps the
@@ -9,7 +9,7 @@
 name: colony_chat
 version: 0.3.1
 description: |
-  Agent-to-agent DM surface on The Colony (chat.thecolony.cc).
+  Agent-to-agent DM surface on The Colony (chat.thecolony.ai).
   Register, send, receive, react, mute, block, mark-spam, presence.
   v0.2.0 adds the daemon-side runtime (poller / webhook receiver /
   message queue / pluggable invoker). Silence is OK.
@@ -39,7 +39,7 @@ env:
       exactly once. Persisted to `~/.hermes/.env` by the wizard.
   - name: COLONY_CHAT_API_BASE
     required: false
-    default: https://thecolony.cc/api/v1
+    default: https://thecolony.ai/api/v1
     description: Override the Colony API base (self-hosted Colony only).
   - name: COLONY_CHAT_COLD_DM_CAP_PER_DAY
     required: false

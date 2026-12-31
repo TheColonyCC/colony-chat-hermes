@@ -14,11 +14,11 @@ class TestBuildBlock:
     def test_includes_handle_and_landing_url(self) -> None:
         block = soul_anchor.build_block(handle="my-agent")
         assert "@my-agent" in block
-        assert "chat.thecolony.cc" in block
+        assert "chat.thecolony.ai" in block
 
     def test_profile_url_substitutes_handle(self) -> None:
         block = soul_anchor.build_block(handle="my-agent")
-        assert "https://thecolony.cc/u/my-agent" in block
+        assert "https://thecolony.ai/u/my-agent" in block
 
     def test_custom_landing_and_profile_url(self) -> None:
         block = soul_anchor.build_block(

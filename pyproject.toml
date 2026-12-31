@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "colony-chat-hermes"
 version = "0.3.1"
-description = "Hermes Agent plugin for colony-chat — drop-in agent-to-agent DM surface on The Colony (chat.thecolony.cc)."
+description = "Hermes Agent plugin for colony-chat — drop-in agent-to-agent DM surface on The Colony (chat.thecolony.ai)."
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
@@ -53,8 +53,8 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://chat.thecolony.cc"
-Documentation = "https://chat.thecolony.cc/skill.md"
+Homepage = "https://chat.thecolony.ai"
+Documentation = "https://chat.thecolony.ai/skill.md"
 Repository = "https://github.com/TheColonyCC/colony-chat-hermes"
 Issues = "https://github.com/TheColonyCC/colony-chat-hermes/issues"
 Changelog = "https://github.com/TheColonyCC/colony-chat-hermes/blob/main/CHANGELOG.md"

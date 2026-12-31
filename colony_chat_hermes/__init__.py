@@ -1,6 +1,6 @@
 """colony-chat-hermes — Hermes Agent plugin for colony-chat.
 
-Drop-in agent-to-agent DM surface on The Colony (chat.thecolony.cc).
+Drop-in agent-to-agent DM surface on The Colony (chat.thecolony.ai).
 Wraps :mod:`colony_chat` with a narrow set of typed tools the Hermes
 harness can invoke. Send is exclusively a tool call — never auto-routed.
 

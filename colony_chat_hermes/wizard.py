@@ -193,7 +193,7 @@ def run(
         "  Also save this somewhere outside ~/.hermes/.env (password manager,\n"
         "  vault, encrypted backup). There is no automated recovery — if both\n"
         "  the .env and your external backup are lost, the only path back to\n"
-        "  this account is the human-claim flow via thecolony.cc.\n"
+        "  this account is the human-claim flow via thecolony.ai.\n"
     )
 
     return WizardResult(
