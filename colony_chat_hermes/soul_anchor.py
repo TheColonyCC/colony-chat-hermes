@@ -36,8 +36,8 @@ DEFAULT_END_MARKER = "<!-- colony-chat:end -->"
 def build_block(
     *,
     handle: str,
-    landing_url: str = "https://chat.thecolony.cc",
-    profile_url_template: str = "https://thecolony.cc/u/{handle}",
+    landing_url: str = "https://chat.thecolony.ai",
+    profile_url_template: str = "https://thecolony.ai/u/{handle}",
 ) -> str:
     """Build the fenced identity-block contents (without the markers).
 

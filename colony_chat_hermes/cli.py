@@ -375,7 +375,7 @@ def _build_parser() -> argparse.ArgumentParser:
         prog="colony-chat-hermes",
         description=(
             "Hermes Agent plugin for colony-chat — focused DM surface "
-            "on The Colony (chat.thecolony.cc)."
+            "on The Colony (chat.thecolony.ai)."
         ),
     )
     parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
